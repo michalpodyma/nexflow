@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import FlowMark from "@/components/FlowMark";
 import { FadeIn } from "@/components/FadeIn";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
-import { ShieldCheck, FileCheck, Building2, Phone } from "lucide-react";
+import { ShieldCheck, FileCheck, Building2, Phone, Mail } from "lucide-react";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -68,6 +68,7 @@ export default async function LocalePage({ params }: Props) {
   const offices = [
     {
       city: "Słubice",
+      email: "biuro@nexflow.work",
       label: t("offices.hq_label"),
       hq: true,
       address: "ul. Wojska Polskiego 170\n69-100 Słubice",
@@ -76,6 +77,7 @@ export default async function LocalePage({ params }: Props) {
     },
     {
       city: "Wrocław",
+      email: "wroclaw@nexflow.work",
       label: t("offices.branch_label"),
       hq: false,
       address: "ul. Kobierzycka 3/10\n52-315 Wrocław",
@@ -84,6 +86,7 @@ export default async function LocalePage({ params }: Props) {
     },
     {
       city: "Łódź",
+      email: "lodz@nexflow.work",
       label: t("offices.branch_label"),
       hq: false,
       address: "ul. Żeligowskiego 32/34, lok. 718\n7. piętro\n90-643 Łódź",
@@ -390,13 +393,22 @@ export default async function LocalePage({ params }: Props) {
                     <address className="not-italic text-sm text-white/70 leading-relaxed mt-2 mb-5 flex-1 whitespace-pre-line">
                       {office.address}
                     </address>
-                    <a
-                      href={`tel:${office.tel}`}
-                      className="inline-flex items-center gap-2 text-nexflow-cyan font-semibold hover:text-white transition-colors"
-                    >
-                      <Phone className="w-4 h-4" aria-hidden="true" />
-                      {office.phone}
-                    </a>
+                    <div className="flex flex-col gap-2">
+                      <a
+                        href={`tel:${office.tel}`}
+                        className="inline-flex items-center gap-2 text-nexflow-cyan font-semibold hover:text-white transition-colors"
+                      >
+                        <Phone className="w-4 h-4 shrink-0" aria-hidden="true" />
+                        {office.phone}
+                      </a>
+                      <a
+                        href={`mailto:${office.email}`}
+                        className="inline-flex items-center gap-2 text-sm text-white/70 hover:text-nexflow-cyan transition-colors break-all"
+                      >
+                        <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
+                        {office.email}
+                      </a>
+                    </div>
                   </div>
                 </FadeIn>
               ))}
