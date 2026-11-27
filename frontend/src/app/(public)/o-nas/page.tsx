@@ -293,38 +293,53 @@ export default function AboutPage() {
             </div>
           </FadeIn>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div className="max-w-5xl mx-auto">
             {[
-              { name: "Michał Podyma", role: "Prezes Zarządu", email: "mp@nexflow.work", initials: "MP", office: "Słubice" },
-              { name: "Anatolii Tychonenko", role: "Wiceprezes Zarządu", email: "at@nexflow.work", initials: "AT", office: "Słubice" },
-              { name: "Swietłana Owsiejczuk", role: "Manager", email: "so@nexflow.work", initials: "SO", office: "Słubice" },
-              { name: "Vitalina Slobodianiuk", role: "Key Account & Operations Manager", email: "vs@nexflow.work", initials: "VS", office: "Słubice" },
-              { name: "Hanna Serheeva", role: "Rekruter i Koordynator", email: "as@nexflow.work", initials: "HS", office: "Słubice" },
-              { name: "Hanna Rybakova", role: "Rekruter i Koordynator", email: "ar@nexflow.work", initials: "HR", office: "Słubice" },
-              { name: "Olena Omelchenko", role: "Specjalista ds. Kadr i Płac", email: "ao@nexflow.work", initials: "OO", office: "Słubice" },
-              { name: "Khatiia Hoholidze", role: "Specjalista ds. Kadr i Płac", email: "kh@nexflow.work", initials: "KH", office: "Słubice" },
-              { name: "Alona Gałecka", role: "Specjalista ds. Kadr i Płac", email: "ag@nexflow.work", initials: "AG", office: "Słubice" },
-              { name: "Svetlana Shmyhol", role: "Koordynator i Rekruter", email: "ss@nexflow.work", initials: "SS", office: "Wrocław" },
-              { name: "Maria Senkiv", role: "Coordinator", email: "ms@nexflow.work", initials: "MS", office: "Łódź" },
-              { name: "Daria Klimowicz", role: "Coordinator", email: "dk@nexflow.work", initials: "DK", office: "Łódź" },
-              // Olha Yablonska — Key Account & Operations Manager, oy@nexflow.work, Słubice.
-              // Maternity leave to ~Oct 2027; Vitalina Slobodianiuk covers. Restore on her return.
-            ].map((person, i) => (
-              <FadeIn key={person.name} delay={i * 60}>
-                <div className="bg-white/10 rounded-xl p-6 border border-white/10 text-center hover:bg-white/15 hover:-translate-y-1 transition-all duration-300 h-full">
-                  <InitialsAvatar initials={person.initials} />
-                  <h3 className="font-semibold text-white text-base">{person.name}</h3>
-                  <p className="text-nexflow-cyan text-xs mt-1">{person.role}</p>
-                  <p className="text-white/50 text-xs mt-0.5">{person.office}</p>
-                  <div className="mt-4 space-y-1 text-xs text-white/60">
-                    <p>
-                      <a href={`mailto:${person.email}`} className="hover:text-nexflow-cyan transition-colors">
-                        {person.email}
-                      </a>
-                    </p>
+              { label: "Siedziba główna — Słubice", city: "Słubice" },
+              { label: "Biuro Wrocław", city: "Wrocław" },
+              { label: "Biuro Łódź", city: "Łódź" },
+            ].map((group) => (
+              <div key={group.city} className="mb-14 last:mb-0">
+                <FadeIn>
+                  <div className="flex items-center gap-4 mb-6">
+                    <h3 className="text-nexflow-cyan text-xs font-bold uppercase tracking-wider shrink-0">{group.label}</h3>
+                    <span className="h-px flex-1 bg-white/15" />
                   </div>
+                </FadeIn>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {[
+                    { name: "Michał Podyma", role: "Prezes Zarządu", email: "mp@nexflow.work", initials: "MP", office: "Słubice" },
+                    { name: "Anatolii Tychonenko", role: "Wiceprezes Zarządu", email: "at@nexflow.work", initials: "AT", office: "Słubice" },
+                    { name: "Swietłana Owsiejczuk", role: "Manager", email: "so@nexflow.work", initials: "SO", office: "Słubice" },
+                    { name: "Vitalina Slobodianiuk", role: "Key Account & Operations Manager", email: "vs@nexflow.work", initials: "VS", office: "Słubice" },
+                    { name: "Hanna Serheeva", role: "Rekruter i Koordynator", email: "as@nexflow.work", initials: "HS", office: "Słubice" },
+                    { name: "Hanna Rybakova", role: "Rekruter i Koordynator", email: "ar@nexflow.work", initials: "HR", office: "Słubice" },
+                    { name: "Olena Omelchenko", role: "Specjalista ds. Kadr i Płac", email: "ao@nexflow.work", initials: "OO", office: "Słubice" },
+                    { name: "Khatiia Hoholidze", role: "Specjalista ds. Kadr i Płac", email: "kh@nexflow.work", initials: "KH", office: "Słubice" },
+                    { name: "Alona Gałecka", role: "Specjalista ds. Kadr i Płac", email: "ag@nexflow.work", initials: "AG", office: "Słubice" },
+                    { name: "Svetlana Shmyhol", role: "Koordynator i Rekruter", email: "ss@nexflow.work", initials: "SS", office: "Wrocław" },
+                    { name: "Maria Senkiv", role: "Coordinator", email: "ms@nexflow.work", initials: "MS", office: "Łódź" },
+                    { name: "Daria Klimowicz", role: "Coordinator", email: "dk@nexflow.work", initials: "DK", office: "Łódź" },
+                    // Olha Yablonska — Key Account & Operations Manager, oy@nexflow.work, Słubice.
+                    // Maternity leave to ~Oct 2027; Vitalina Slobodianiuk covers. Restore on her return.
+                  ].filter((person) => person.office === group.city).map((person, i) => (
+                    <FadeIn key={person.name} delay={i * 60}>
+                      <div className="bg-white/10 rounded-xl p-6 border border-white/10 text-center hover:bg-white/15 hover:-translate-y-1 transition-all duration-300 h-full">
+                        <InitialsAvatar initials={person.initials} />
+                        <h3 className="font-semibold text-white text-base">{person.name}</h3>
+                        <p className="text-nexflow-cyan text-xs mt-1">{person.role}</p>
+                        <div className="mt-4 space-y-1 text-xs text-white/60">
+                          <p>
+                            <a href={`mailto:${person.email}`} className="hover:text-nexflow-cyan transition-colors">
+                              {person.email}
+                            </a>
+                          </p>
+                        </div>
+                      </div>
+                    </FadeIn>
+                  ))}
                 </div>
-              </FadeIn>
+              </div>
             ))}
           </div>
         </div>

@@ -129,6 +129,12 @@
       "book": "Book a call →",
       "services": "See our services",
       "phone_label": "Or call us directly:"
+    },
+    "offices": {
+      "heading": "Three offices in Poland",
+      "sub": "Headquarters on the German-Polish border plus regional offices in Wrocław and Łódź — call the one nearest you.",
+      "hq_label": "Headquarters",
+      "branch_label": "Regional office"
     }
   },
   "Services": {
@@ -240,7 +246,9 @@
     "office_hq_note": "DE-PL border",
     "office_hq_maps": "Google Maps →",
     "office_wroclaw_label": "Wrocław Office",
-    "office_wroclaw_maps": "Google Maps →"
+    "office_wroclaw_maps": "Google Maps →",
+    "office_lodz_label": "Łódź Office",
+    "office_lodz_maps": "Google Maps →"
   },
   "ContactForm": {
     "iam": "I am",

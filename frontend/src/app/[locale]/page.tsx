@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 import FlowMark from "@/components/FlowMark";
 import { FadeIn } from "@/components/FadeIn";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
-import { ShieldCheck, FileCheck, Building2 } from "lucide-react";
+import { ShieldCheck, FileCheck, Building2, Phone } from "lucide-react";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -63,6 +63,33 @@ export default async function LocalePage({ params }: Props) {
     { value: t("stats.workers_value"), label: t("stats.workers_label"), sublabel: t("stats.workers_sub") },
     { value: t("stats.nationalities_value"), label: t("stats.nationalities_label"), sublabel: t("stats.nationalities_sub") },
     { value: t("stats.kraz_value"), label: t("stats.kraz_label"), sublabel: t("stats.kraz_sub") },
+  ];
+
+  const offices = [
+    {
+      city: "Słubice",
+      label: t("offices.hq_label"),
+      hq: true,
+      address: "ul. Wojska Polskiego 170\n69-100 Słubice",
+      phone: "+48 224 878 828",
+      tel: "+48224878828",
+    },
+    {
+      city: "Wrocław",
+      label: t("offices.branch_label"),
+      hq: false,
+      address: "ul. Kobierzycka 3/10\n52-315 Wrocław",
+      phone: "+48 880 147 186",
+      tel: "+48880147186",
+    },
+    {
+      city: "Łódź",
+      label: t("offices.branch_label"),
+      hq: false,
+      address: "ul. Żeligowskiego 32/34, lok. 718\n7. piętro\n90-643 Łódź",
+      phone: "+48 539 668 930",
+      tel: "+48539668930",
+    },
   ];
 
   const statIcons = [
@@ -334,6 +361,44 @@ export default async function LocalePage({ params }: Props) {
                 <div key={logo.alt} className="w-36 h-14 flex items-center justify-center">
                   <Image src={logo.src} alt={logo.alt} width={logo.w} height={logo.h} className="max-h-full max-w-full object-contain" />
                 </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Offices */}
+        <section className="py-20 bg-nexflow-navy text-white">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <FadeIn>
+              <div className="text-center max-w-2xl mx-auto">
+                <h2 className="text-3xl sm:text-4xl font-bold">{t("offices.heading")}</h2>
+                <p className="mt-4 text-white/70">{t("offices.sub")}</p>
+              </div>
+            </FadeIn>
+            <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+              {offices.map((office, i) => (
+                <FadeIn key={office.city} delay={i * 120} className="h-full">
+                  <div className="h-full bg-white/5 border border-white/10 rounded-2xl p-6 flex flex-col hover:bg-white/10 hover:-translate-y-1 transition-all duration-300">
+                    <span
+                      className={`self-start inline-block text-xs font-bold uppercase tracking-wider px-2 py-1 rounded mb-3 ${
+                        office.hq ? "bg-nexflow-cyan text-nexflow-navy" : "bg-white/10 text-white/80"
+                      }`}
+                    >
+                      {office.label}
+                    </span>
+                    <h3 className="text-xl font-bold">{office.city}</h3>
+                    <address className="not-italic text-sm text-white/70 leading-relaxed mt-2 mb-5 flex-1 whitespace-pre-line">
+                      {office.address}
+                    </address>
+                    <a
+                      href={`tel:${office.tel}`}
+                      className="inline-flex items-center gap-2 text-nexflow-cyan font-semibold hover:text-white transition-colors"
+                    >
+                      <Phone className="w-4 h-4" aria-hidden="true" />
+                      {office.phone}
+                    </a>
+                  </div>
+                </FadeIn>
               ))}
             </div>
           </div>

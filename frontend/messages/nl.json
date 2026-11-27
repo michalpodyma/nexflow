@@ -307,6 +307,12 @@
       "book": "Gesprek plannen →",
       "services": "Bekijk onze diensten",
       "phone_label": "Of bel ons direct:"
+    },
+    "offices": {
+      "heading": "Drie kantoren in Polen",
+      "sub": "Hoofdkantoor aan de Duits-Poolse grens en regionale kantoren in Wrocław en Łódź — bel het kantoor dat het dichtst bij u ligt.",
+      "hq_label": "Hoofdkantoor",
+      "branch_label": "Regionaal kantoor"
     }
   },
   "Services": {
@@ -418,7 +424,9 @@
     "office_hq_note": "DE-PL grens",
     "office_hq_maps": "Google Maps →",
     "office_wroclaw_label": "Kantoor Wrocław",
-    "office_wroclaw_maps": "Google Maps →"
+    "office_wroclaw_maps": "Google Maps →",
+    "office_lodz_label": "Kantoor Łódź",
+    "office_lodz_maps": "Google Maps →"
   },
   "ContactForm": {
     "iam": "Ik ben",

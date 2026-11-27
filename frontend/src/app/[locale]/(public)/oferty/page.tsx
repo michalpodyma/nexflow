@@ -74,6 +74,17 @@ const hiringOrgSchema = {
         addressCountry: "PL",
       },
     },
+    {
+      "@type": "LocalBusiness",
+      name: "Nexflow Łódź",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "ul. Żeligowskiego 32/34, lok. 718",
+        postalCode: "90-643",
+        addressLocality: "Łódź",
+        addressCountry: "PL",
+      },
+    },
   ],
 };
 

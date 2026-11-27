@@ -55,6 +55,12 @@ const TEAM = [
   // Vitalina Slobodianiuk covers the role and took over the phone number. Restore on her return.
 ] as const;
 
+const OFFICE_GROUPS = [
+  { city: "Słubice", labelKey: "office_hq_label", showCity: true },
+  { city: "Wrocław", labelKey: "office_wroclaw_label", showCity: false },
+  { city: "Łódź", labelKey: "office_lodz_label", showCity: false },
+] as const;
+
 const VALUE_KEYS = ["v1", "v2", "v3", "v4"] as const;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -81,6 +87,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function AboutPage({ params }: Props) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "AboutPage" });
+  const tOffice = await getTranslations({ locale, namespace: "Contact" });
 
   return (
     <>
@@ -246,23 +253,36 @@ export default async function AboutPage({ params }: Props) {
             </div>
           </FadeIn>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {TEAM.map((person, i) => (
-              <FadeIn key={person.name} delay={i * 60}>
-                <div className="bg-white/10 rounded-xl p-6 border border-white/10 text-center hover:bg-white/15 hover:-translate-y-1 transition-all duration-300 h-full">
-                  <InitialsAvatar initials={person.initials} />
-                  <h3 className="font-semibold text-white text-base">{person.name}</h3>
-                  <p className="text-nexflow-cyan text-xs mt-1">{t(person.roleKey)}</p>
-                  <p className="text-white/50 text-xs mt-0.5">{person.office}</p>
-                  <div className="mt-4 space-y-1 text-xs text-white/60">
-                    <p>
-                      <a href={`mailto:${person.email}`} className="hover:text-nexflow-cyan transition-colors">
-                        {person.email}
-                      </a>
-                    </p>
+          <div className="max-w-5xl mx-auto space-y-14">
+            {OFFICE_GROUPS.map((group) => (
+              <div key={group.city}>
+                <FadeIn>
+                  <div className="flex items-center gap-4 mb-6">
+                    <h3 className="text-nexflow-cyan text-xs font-bold uppercase tracking-wider shrink-0">
+                      {group.showCity ? `${tOffice(group.labelKey)} — ${group.city}` : tOffice(group.labelKey)}
+                    </h3>
+                    <span className="h-px flex-1 bg-white/15" />
                   </div>
+                </FadeIn>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {TEAM.filter((person) => person.office === group.city).map((person, i) => (
+                    <FadeIn key={person.name} delay={i * 60}>
+                      <div className="bg-white/10 rounded-xl p-6 border border-white/10 text-center hover:bg-white/15 hover:-translate-y-1 transition-all duration-300 h-full">
+                        <InitialsAvatar initials={person.initials} />
+                        <h3 className="font-semibold text-white text-base">{person.name}</h3>
+                        <p className="text-nexflow-cyan text-xs mt-1">{t(person.roleKey)}</p>
+                        <div className="mt-4 space-y-1 text-xs text-white/60">
+                          <p>
+                            <a href={`mailto:${person.email}`} className="hover:text-nexflow-cyan transition-colors">
+                              {person.email}
+                            </a>
+                          </p>
+                        </div>
+                      </div>
+                    </FadeIn>
+                  ))}
                 </div>
-              </FadeIn>
+              </div>
             ))}
           </div>
         </div>

@@ -184,6 +184,12 @@
       "book": "Gespräch vereinbaren →",
       "services": "Unsere Leistungen ansehen",
       "phone_label": "Oder rufen Sie direkt an:"
+    },
+    "offices": {
+      "heading": "Drei Büros in Polen",
+      "sub": "Hauptsitz an der deutsch-polnischen Grenze sowie Regionalbüros in Wrocław und Łódź — rufen Sie das nächstgelegene an.",
+      "hq_label": "Hauptsitz",
+      "branch_label": "Regionalbüro"
     }
   },
   "Services": {
@@ -295,7 +301,9 @@
     "office_hq_note": "DE-PL-Grenze",
     "office_hq_maps": "Google Maps →",
     "office_wroclaw_label": "Büro Wrocław",
-    "office_wroclaw_maps": "Google Maps →"
+    "office_wroclaw_maps": "Google Maps →",
+    "office_lodz_label": "Büro Łódź",
+    "office_lodz_maps": "Google Maps →"
   },
   "ContactForm": {
     "iam": "Ich bin",

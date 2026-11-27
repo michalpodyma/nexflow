@@ -67,6 +67,17 @@ export default async function ContactPage({ params }: Props) {
           "addressCountry": "PL",
         },
       },
+      {
+        "@type": "Place",
+        "name": "Nexflow — Biuro Łódź",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ul. Żeligowskiego 32/34, lok. 718",
+          "postalCode": "90-643",
+          "addressLocality": "Łódź",
+          "addressCountry": "PL",
+        },
+      },
     ],
   };
 
@@ -99,7 +110,7 @@ export default async function ContactPage({ params }: Props) {
           <p className="text-nexflow-cyan text-sm font-semibold uppercase tracking-wider mb-6">
             {t("offices_heading")}
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {/* HQ card */}
             <div className="bg-nexflow-navy text-white rounded-2xl p-6 flex flex-col">
               <div className="flex items-start justify-between mb-4">
@@ -152,6 +163,33 @@ export default async function ContactPage({ params }: Props) {
                 className="inline-flex items-center gap-1 text-nexflow-navy text-sm font-semibold hover:underline hover:text-nexflow-cyan-dark transition-colors"
               >
                 {t("office_wroclaw_maps")}
+              </a>
+            </div>
+            {/* Łódź card */}
+            <div className="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm flex flex-col">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <span className="inline-block text-xs font-bold uppercase tracking-wider bg-nexflow-navy/10 text-nexflow-navy px-2 py-1 rounded mb-3">
+                    {t("office_lodz_label")}
+                  </span>
+                  <h2 className="text-xl font-bold text-nexflow-navy">Łódź</h2>
+                </div>
+                <div className="w-10 h-10 rounded-full bg-nexflow-navy/10 flex items-center justify-center shrink-0 text-lg">
+                  📍
+                </div>
+              </div>
+              <address className="not-italic text-sm text-graphite leading-relaxed mb-5 flex-1">
+                ul. Żeligowskiego 32/34, lok. 718<br />
+                7. piętro<br />
+                90-643 Łódź
+              </address>
+              <a
+                href="https://maps.google.com/?q=ul.+%C5%BBeligowskiego+32/34%2C+90-643+%C5%81%C3%B3d%C5%BA"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-nexflow-navy text-sm font-semibold hover:underline hover:text-nexflow-cyan-dark transition-colors"
+              >
+                {t("office_lodz_maps")}
               </a>
             </div>
           </div>

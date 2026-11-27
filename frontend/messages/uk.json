@@ -129,6 +129,12 @@
       "book": "Записатися на дзвінок →",
       "services": "Переглянути наші послуги",
       "phone_label": "Або зателефонуйте напряму:"
+    },
+    "offices": {
+      "heading": "Три офіси в Польщі",
+      "sub": "Головний офіс на кордоні Німеччини та Польщі й регіональні офіси у Вроцлаві та Лодзі — телефонуйте до найближчого.",
+      "hq_label": "Головний офіс",
+      "branch_label": "Регіональний офіс"
     }
   },
   "Services": {
@@ -240,7 +246,9 @@
     "office_hq_note": "кордон DE-PL",
     "office_hq_maps": "Google Maps →",
     "office_wroclaw_label": "Офіс Вроцлав",
-    "office_wroclaw_maps": "Google Maps →"
+    "office_wroclaw_maps": "Google Maps →",
+    "office_lodz_label": "Офіс Лодзь",
+    "office_lodz_maps": "Google Maps →"
   },
   "ContactForm": {
     "iam": "I am",

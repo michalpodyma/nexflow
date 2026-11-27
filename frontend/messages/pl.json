@@ -307,6 +307,12 @@
       "book": "Umów rozmowę →",
       "services": "Zobacz nasze usługi",
       "phone_label": "Lub zadzwoń bezpośrednio:"
+    },
+    "offices": {
+      "heading": "Trzy biura w Polsce",
+      "sub": "Siedziba główna na granicy DE-PL oraz biura regionalne we Wrocławiu i Łodzi — zadzwoń do najbliższego.",
+      "hq_label": "Siedziba główna",
+      "branch_label": "Biuro regionalne"
     }
   },
   "Services": {
@@ -418,7 +424,9 @@
     "office_hq_note": "granica DE-PL",
     "office_hq_maps": "Google Maps →",
     "office_wroclaw_label": "Biuro Wrocław",
-    "office_wroclaw_maps": "Google Maps →"
+    "office_wroclaw_maps": "Google Maps →",
+    "office_lodz_label": "Biuro Łódź",
+    "office_lodz_maps": "Google Maps →"
   },
   "ContactForm": {
     "iam": "Jestem",
