@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const benefits = [
   {
     title: "Szybka rekrutacja",
-    desc: "Pierwsze oferty w 48h od rejestracji. Aktywna pula 240+ zweryfikowanych pracowników.",
+    desc: "Pierwsze oferty w 48h od rejestracji. Aktywna pula 400+ zweryfikowanych pracowników.",
   },
   {
     title: "Pełna dokumentacja",

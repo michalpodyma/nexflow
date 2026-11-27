@@ -33,20 +33,26 @@ const MILESTONE_YEARS = ["2013", "2015", "2018", "2022", "2026"] as const;
 
 const STATS = [
   { value: "2013", labelKey: "stats_founded_label", subKey: "stats_founded_sub" },
-  { value: "240+", labelKey: "stats_workers_label", subKey: "stats_workers_sub" },
+  { value: "400+", labelKey: "stats_workers_label", subKey: "stats_workers_sub" },
   { value: "21+", labelKey: "stats_nat_label", subKey: "stats_nat_sub" },
   { value: "KRAZ", labelKey: "stats_kraz_label", subKey: "stats_kraz_sub" },
 ] as const;
 
 const TEAM = [
-  { name: "Michał Podyma", roleKey: "role_prezes", email: "mp@nexflow.work", initials: "MP" },
-  { name: "Anatolii Tychonenko", roleKey: "role_wiceprezes", email: "at@nexflow.work", initials: "AT" },
-  { name: "Swietłana Owsiejczuk", roleKey: "role_manager", email: "so@nexflow.work", initials: "SO" },
-  { name: "Olha Yablonska", roleKey: "role_kaoManager", email: "oy@nexflow.work", initials: "OY" },
-  { name: "Hanna Serheeva", roleKey: "role_recruiter", email: "as@nexflow.work", initials: "HS" },
-  { name: "Olena Omelchenko", roleKey: "role_hr", email: "ao@nexflow.work", initials: "OO" },
-  { name: "Hanna Rybakova", roleKey: "role_recruiter", email: "ar@nexflow.work", initials: "HR" },
-  { name: "Svetlana Shmyhol", roleKey: "role_coordinator", email: "ss@nexflow.work", initials: "SS" },
+  { name: "Michał Podyma", roleKey: "role_prezes", email: "mp@nexflow.work", initials: "MP", office: "Słubice" },
+  { name: "Anatolii Tychonenko", roleKey: "role_wiceprezes", email: "at@nexflow.work", initials: "AT", office: "Słubice" },
+  { name: "Swietłana Owsiejczuk", roleKey: "role_manager", email: "so@nexflow.work", initials: "SO", office: "Słubice" },
+  { name: "Vitalina Slobodianiuk", roleKey: "role_kaoManager", email: "vs@nexflow.work", initials: "VS", office: "Słubice" },
+  { name: "Hanna Serheeva", roleKey: "role_recruiter", email: "as@nexflow.work", initials: "HS", office: "Słubice" },
+  { name: "Hanna Rybakova", roleKey: "role_recruiter", email: "ar@nexflow.work", initials: "HR", office: "Słubice" },
+  { name: "Olena Omelchenko", roleKey: "role_hr", email: "ao@nexflow.work", initials: "OO", office: "Słubice" },
+  { name: "Khatiia Hoholidze", roleKey: "role_hr", email: "kh@nexflow.work", initials: "KH", office: "Słubice" },
+  { name: "Alona Gałecka", roleKey: "role_hr", email: "ag@nexflow.work", initials: "AG", office: "Słubice" },
+  { name: "Svetlana Shmyhol", roleKey: "role_coordinator", email: "ss@nexflow.work", initials: "SS", office: "Wrocław" },
+  { name: "Maria Senkiv", roleKey: "role_coordinator", email: "ms@nexflow.work", initials: "MS", office: "Łódź" },
+  { name: "Daria Klimowicz", roleKey: "role_coordinator", email: "dk@nexflow.work", initials: "DK", office: "Łódź" },
+  // Olha Yablonska — role_kaoManager, oy@nexflow.work, Słubice. On maternity leave to ~Oct 2027;
+  // Vitalina Slobodianiuk covers the role and took over the phone number. Restore on her return.
 ] as const;
 
 const VALUE_KEYS = ["v1", "v2", "v3", "v4"] as const;
@@ -247,6 +253,7 @@ export default async function AboutPage({ params }: Props) {
                   <InitialsAvatar initials={person.initials} />
                   <h3 className="font-semibold text-white text-base">{person.name}</h3>
                   <p className="text-nexflow-cyan text-xs mt-1">{t(person.roleKey)}</p>
+                  <p className="text-white/50 text-xs mt-0.5">{person.office}</p>
                   <div className="mt-4 space-y-1 text-xs text-white/60">
                     <p>
                       <a href={`mailto:${person.email}`} className="hover:text-nexflow-cyan transition-colors">

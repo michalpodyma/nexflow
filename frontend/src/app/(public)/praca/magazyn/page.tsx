@@ -67,7 +67,7 @@ export default function MagazynPage() {
 
               <div className="grid grid-cols-3 gap-4 mb-7">
                 {[
-                  { n: "240+", label: "pracowników" },
+                  { n: "400+", label: "pracowników" },
                   { n: "7 lat", label: "w branży" },
                   { n: "24h", label: "czas odpowiedzi" },
                 ].map((s) => (

@@ -49,7 +49,7 @@ const values = [
   {
     title: "Różnorodność jako siła",
     description:
-      "240+ aktywnych pracowników z 21+ krajów. Polska, Ukraina, Indonezja, Nigeria, Ghana, Kolumbia, Filipiny — każda osoba zweryfikowana, gotowa do pracy.",
+      "400+ aktywnych pracowników z 21+ krajów. Polska, Ukraina, Indonezja, Nigeria, Ghana, Kolumbia, Filipiny — każda osoba zweryfikowana, gotowa do pracy.",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -103,7 +103,7 @@ const milestones = [
 
 const statsData = [
   { value: "2013", label: "rok założenia", sublabel: "jako Eurojob-West" },
-  { value: "240+", label: "aktywnych pracowników", sublabel: "gotowych do pracy" },
+  { value: "400+", label: "aktywnych pracowników", sublabel: "gotowych do pracy" },
   { value: "21+", label: "narodowości", sublabel: "w naszej puli" },
   { value: "KRAZ", label: "certyfikat nr 10916", sublabel: "licencja agencji pracy" },
 ];
@@ -152,7 +152,7 @@ export default function AboutPage() {
                   <p>
                     Ta koncentracja przekłada się na realną przewagę: najszybszy
                     czas rozmieszczenia w branży, głęboką znajomość lokalnych
-                    regulacji pracy, i aktywną pulę ponad 240 zweryfikowanych
+                    regulacji pracy, i aktywną pulę ponad 400 zweryfikowanych
                     pracowników gotowych do pracy już dziś.
                   </p>
                 </div>
@@ -295,20 +295,27 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {[
-              { name: "Michał Podyma", role: "Prezes Zarządu", email: "mp@nexflow.work", initials: "MP" },
-              { name: "Anatolii Tychonenko", role: "Wiceprezes Zarządu", email: "at@nexflow.work", initials: "AT" },
-              { name: "Swietłana Owsiejczuk", role: "Manager", email: "so@nexflow.work", initials: "SO" },
-              { name: "Olha Yablonska", role: "Key Account & Operations Manager", email: "oy@nexflow.work", initials: "OY" },
-              { name: "Hanna Serheeva", role: "Rekruter i Koordynator", email: "as@nexflow.work", initials: "HS" },
-              { name: "Olena Omelchenko", role: "Specjalista ds. Kadr i Płac", email: "ao@nexflow.work", initials: "OO" },
-              { name: "Hanna Rybakova", role: "Rekruter i Koordynator", email: "ar@nexflow.work", initials: "HR" },
-              { name: "Svetlana Shmyhol", role: "Koordynator i Rekruter", email: "ss@nexflow.work", initials: "SS" },
+              { name: "Michał Podyma", role: "Prezes Zarządu", email: "mp@nexflow.work", initials: "MP", office: "Słubice" },
+              { name: "Anatolii Tychonenko", role: "Wiceprezes Zarządu", email: "at@nexflow.work", initials: "AT", office: "Słubice" },
+              { name: "Swietłana Owsiejczuk", role: "Manager", email: "so@nexflow.work", initials: "SO", office: "Słubice" },
+              { name: "Vitalina Slobodianiuk", role: "Key Account & Operations Manager", email: "vs@nexflow.work", initials: "VS", office: "Słubice" },
+              { name: "Hanna Serheeva", role: "Rekruter i Koordynator", email: "as@nexflow.work", initials: "HS", office: "Słubice" },
+              { name: "Hanna Rybakova", role: "Rekruter i Koordynator", email: "ar@nexflow.work", initials: "HR", office: "Słubice" },
+              { name: "Olena Omelchenko", role: "Specjalista ds. Kadr i Płac", email: "ao@nexflow.work", initials: "OO", office: "Słubice" },
+              { name: "Khatiia Hoholidze", role: "Specjalista ds. Kadr i Płac", email: "kh@nexflow.work", initials: "KH", office: "Słubice" },
+              { name: "Alona Gałecka", role: "Specjalista ds. Kadr i Płac", email: "ag@nexflow.work", initials: "AG", office: "Słubice" },
+              { name: "Svetlana Shmyhol", role: "Koordynator i Rekruter", email: "ss@nexflow.work", initials: "SS", office: "Wrocław" },
+              { name: "Maria Senkiv", role: "Coordinator", email: "ms@nexflow.work", initials: "MS", office: "Łódź" },
+              { name: "Daria Klimowicz", role: "Coordinator", email: "dk@nexflow.work", initials: "DK", office: "Łódź" },
+              // Olha Yablonska — Key Account & Operations Manager, oy@nexflow.work, Słubice.
+              // Maternity leave to ~Oct 2027; Vitalina Slobodianiuk covers. Restore on her return.
             ].map((person, i) => (
               <FadeIn key={person.name} delay={i * 60}>
                 <div className="bg-white/10 rounded-xl p-6 border border-white/10 text-center hover:bg-white/15 hover:-translate-y-1 transition-all duration-300 h-full">
                   <InitialsAvatar initials={person.initials} />
                   <h3 className="font-semibold text-white text-base">{person.name}</h3>
                   <p className="text-nexflow-cyan text-xs mt-1">{person.role}</p>
+                  <p className="text-white/50 text-xs mt-0.5">{person.office}</p>
                   <div className="mt-4 space-y-1 text-xs text-white/60">
                     <p>
                       <a href={`mailto:${person.email}`} className="hover:text-nexflow-cyan transition-colors">

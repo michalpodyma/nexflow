@@ -137,7 +137,7 @@ export default function JobsPage() {
               </p>
               <div className="grid grid-cols-3 gap-4 mb-7">
                 {[
-                  { n: "240+", label: "Mitarbeiter" },
+                  { n: "400+", label: "Mitarbeiter" },
                   { n: "7 J.", label: "Erfahrung" },
                   { n: "24h", label: "Antwortzeit" },
                 ].map((s) => (
