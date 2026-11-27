@@ -199,7 +199,7 @@
     "company_heading": "Bedrijf",
     "copyright": "© {year} Nexflow Sp. z o.o. Alle rechten voorbehouden.",
     "legal": "Nexflow Sp. z o.o. | BTW: PL5981632310 | KRS: 0000496516 | REGON: 081188992",
-    "legal2": "Werkend onder KRAZ-certificaat nr. 10916. Hoofdkantoor: ul. Wojska Polskiego 170, 69-100 Słubice (DE-PL grens). Kantoor Wrocław: ul. Kobierzycka 3/10, 52-315 Wrocław.",
+    "legal2": "Werkend onder KRAZ-certificaat nr. 10916. Hoofdkantoor: ul. Wojska Polskiego 170, 69-100 Słubice (DE-PL grens). Kantoor Wrocław: ul. Kobierzycka 3/10, 52-315 Wrocław. Kantoor Łódź: ul. Żeligowskiego 32/34, kamer 718, 90-643 Łódź.",
     "links": {
       "temp_workers": "Uitzendkrachten",
       "permanent": "Vaste aanwerving",
@@ -418,7 +418,7 @@
       "manager": "Manager"
     },
     "legal_kraz": "KRAZ-certificaat Nr. 10916",
-    "legal_location": "Hoofdkantoor: ul. Wojska Polskiego 170, 69-100 Słubice (DE-PL grens) | Kantoor Wrocław: ul. Kobierzycka 3/10, 52-315 Wrocław",
+    "legal_location": "Hoofdkantoor: ul. Wojska Polskiego 170, 69-100 Słubice (DE-PL grens) | Kantoor Wrocław: ul. Kobierzycka 3/10, 52-315 Wrocław | Kantoor Łódź: ul. Żeligowskiego 32/34, kamer 718, 90-643 Łódź",
     "offices_heading": "Bezoek ons",
     "office_hq_label": "Hoofdkantoor",
     "office_hq_note": "DE-PL grens",
