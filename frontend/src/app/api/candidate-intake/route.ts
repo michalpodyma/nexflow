@@ -32,6 +32,12 @@ const RESEND_API_KEY = process.env.RESEND_API_KEY;
 const RESEND_FROM = process.env.RESEND_FROM_EMAIL ?? "noreply@nexflow.work";
 const BACKEND_URL = process.env.NEXT_PUBLIC_API_URL?.trim() ?? "http://localhost:8000";
 
+// Where applicants are told to reply. Must be a mailbox we actually read:
+// RESEND_FROM is send-only, so without an explicit reply-to a candidate who
+// hits Reply lands in a black hole. hr@ is the "Rekrutacja" group the
+// recruiters work out of, and is already the target of /api/contact.
+const CONTACT_EMAIL = "hr@nexflow.work";
+
 // ---------------------------------------------------------------------------
 // HubSpot helpers
 // ---------------------------------------------------------------------------
@@ -132,7 +138,7 @@ const EMAIL_TEMPLATES: Record<
         <p>Twoja aplikacja została odebrana. Nasz rekruter skontaktuje się z Tobą
            w ciągu <strong>48 godzin</strong>.</p>
         <p style="color:#555">Pytania? Napisz do nas:
-           <a href="mailto:kontakt@nexflow.eu" style="color:#0090e0">kontakt@nexflow.eu</a></p>
+           <a href="mailto:${CONTACT_EMAIL}" style="color:#0090e0">${CONTACT_EMAIL}</a></p>
         <hr style="margin:24px 0;border:none;border-top:1px solid #eee"/>
         <p style="font-size:12px;color:#999">Nexflow sp. z o.o. | Słubice, Polska</p>
       </div>`,
@@ -146,7 +152,7 @@ const EMAIL_TEMPLATES: Record<
         <p>Wir haben Ihre Anfrage erhalten. Unser Recruiter wird sich innerhalb von
            <strong>48 Stunden</strong> bei Ihnen melden.</p>
         <p style="color:#555">Fragen? Schreiben Sie uns:
-           <a href="mailto:kontakt@nexflow.eu" style="color:#0090e0">kontakt@nexflow.eu</a></p>
+           <a href="mailto:${CONTACT_EMAIL}" style="color:#0090e0">${CONTACT_EMAIL}</a></p>
         <hr style="margin:24px 0;border:none;border-top:1px solid #eee"/>
         <p style="font-size:12px;color:#999">Nexflow sp. z o.o. | Słubice, Polen</p>
       </div>`,
@@ -160,7 +166,7 @@ const EMAIL_TEMPLATES: Record<
         <p>We received your application. A recruiter will contact you within
            <strong>48 hours</strong>.</p>
         <p style="color:#555">Questions? Email us:
-           <a href="mailto:kontakt@nexflow.eu" style="color:#0090e0">kontakt@nexflow.eu</a></p>
+           <a href="mailto:${CONTACT_EMAIL}" style="color:#0090e0">${CONTACT_EMAIL}</a></p>
         <hr style="margin:24px 0;border:none;border-top:1px solid #eee"/>
         <p style="font-size:12px;color:#999">Nexflow sp. z o.o. | Słubice, Poland</p>
       </div>`,
@@ -174,7 +180,7 @@ const EMAIL_TEMPLATES: Record<
         <p>Ваша заявка отримана. Наш рекрутер зв'яжеться з Вами протягом
            <strong>48 годин</strong>.</p>
         <p style="color:#555">Питання? Напишіть нам:
-           <a href="mailto:kontakt@nexflow.eu" style="color:#0090e0">kontakt@nexflow.eu</a></p>
+           <a href="mailto:${CONTACT_EMAIL}" style="color:#0090e0">${CONTACT_EMAIL}</a></p>
         <hr style="margin:24px 0;border:none;border-top:1px solid #eee"/>
         <p style="font-size:12px;color:#999">Nexflow sp. z o.o. | Słubice, Польща</p>
       </div>`,
@@ -196,6 +202,7 @@ async function sendConfirmationEmail(p: IntakePayload): Promise<void> {
     body: JSON.stringify({
       from: RESEND_FROM,
       to: [p.email],
+      reply_to: CONTACT_EMAIL,
       subject: template.subject,
       html: template.html(p.first_name),
     }),

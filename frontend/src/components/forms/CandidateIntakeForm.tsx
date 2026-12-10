@@ -91,7 +91,7 @@ const messages: Record<Locale, Messages> = {
       "Wyrażam zgodę na przetwarzanie moich danych osobowych przez Nexflow sp. z o.o. w celu rekrutacji, zgodnie z RODO.",
     privacyPolicyLabel: "Polityka prywatności",
     privacyPolicyText:
-      "Nexflow sp. z o.o. przetwarza Twoje dane osobowe w celu przeprowadzenia rekrutacji na podstawie art. 6 ust. 1 lit. b RODO. Dane będą przechowywane przez 12 miesięcy od momentu złożenia aplikacji, chyba że zostaniesz zatrudniony/a — wówczas dane są przechowywane przez czas trwania stosunku pracy. Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia oraz przenoszenia. Kontakt: kontakt@nexflow.eu",
+      "Nexflow sp. z o.o. przetwarza Twoje dane osobowe w celu przeprowadzenia rekrutacji na podstawie art. 6 ust. 1 lit. b RODO. Dane będą przechowywane przez 12 miesięcy od momentu złożenia aplikacji, chyba że zostaniesz zatrudniony/a — wówczas dane są przechowywane przez czas trwania stosunku pracy. Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia oraz przenoszenia. Kontakt: hr@nexflow.work",
     submit: "Wyślij zgłoszenie",
     submitting: "Wysyłanie...",
     retry: "Spróbuj ponownie",
@@ -164,7 +164,7 @@ const messages: Record<Locale, Messages> = {
       "Ich stimme der Verarbeitung meiner personenbezogenen Daten durch Nexflow sp. z o.o. zum Zweck der Personalvermittlung gemäß DSGVO zu.",
     privacyPolicyLabel: "Datenschutzhinweis",
     privacyPolicyText:
-      "Nexflow sp. z o.o. verarbeitet Ihre personenbezogenen Daten zum Zweck der Durchführung des Bewerbungsverfahrens gemäß Art. 6 Abs. 1 lit. b DSGVO. Die Daten werden 12 Monate nach Einreichung der Bewerbung aufbewahrt, es sei denn, Sie werden eingestellt — in diesem Fall werden die Daten für die Dauer des Beschäftigungsverhältnisses aufbewahrt. Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Datenübertragbarkeit. Kontakt: kontakt@nexflow.eu",
+      "Nexflow sp. z o.o. verarbeitet Ihre personenbezogenen Daten zum Zweck der Durchführung des Bewerbungsverfahrens gemäß Art. 6 Abs. 1 lit. b DSGVO. Die Daten werden 12 Monate nach Einreichung der Bewerbung aufbewahrt, es sei denn, Sie werden eingestellt — in diesem Fall werden die Daten für die Dauer des Beschäftigungsverhältnisses aufbewahrt. Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Datenübertragbarkeit. Kontakt: hr@nexflow.work",
     submit: "Bewerbung absenden",
     submitting: "Wird gesendet...",
     retry: "Erneut versuchen",
@@ -236,7 +236,7 @@ const messages: Record<Locale, Messages> = {
       "I consent to the processing of my personal data by Nexflow sp. z o.o. for recruitment purposes, in accordance with GDPR.",
     privacyPolicyLabel: "Privacy Policy",
     privacyPolicyText:
-      "Nexflow sp. z o.o. processes your personal data for the purpose of conducting the recruitment process pursuant to Art. 6(1)(b) GDPR. Data will be stored for 12 months from application submission, unless you are hired — in which case data is retained for the duration of employment. You have the right to access, rectify, erase, and port your data. Contact: kontakt@nexflow.eu",
+      "Nexflow sp. z o.o. processes your personal data for the purpose of conducting the recruitment process pursuant to Art. 6(1)(b) GDPR. Data will be stored for 12 months from application submission, unless you are hired — in which case data is retained for the duration of employment. You have the right to access, rectify, erase, and port your data. Contact: hr@nexflow.work",
     submit: "Submit application",
     submitting: "Submitting...",
     retry: "Try again",
@@ -308,7 +308,7 @@ const messages: Record<Locale, Messages> = {
       "Я даю згоду на обробку моїх персональних даних компанією Nexflow sp. z o.o. з метою рекрутингу відповідно до GDPR.",
     privacyPolicyLabel: "Політика конфіденційності",
     privacyPolicyText:
-      "Nexflow sp. z o.o. обробляє ваші персональні дані з метою проведення процесу підбору персоналу на підставі ст. 6(1)(b) GDPR. Дані зберігатимуться протягом 12 місяців після подання заявки, якщо вас не буде прийнято на роботу — у такому випадку дані зберігаються протягом трудових відносин. Ви маєте право на доступ, виправлення, видалення та перенесення даних. Контакт: kontakt@nexflow.eu",
+      "Nexflow sp. z o.o. обробляє ваші персональні дані з метою проведення процесу підбору персоналу на підставі ст. 6(1)(b) GDPR. Дані зберігатимуться протягом 12 місяців після подання заявки, якщо вас не буде прийнято на роботу — у такому випадку дані зберігаються протягом трудових відносин. Ви маєте право на доступ, виправлення, видалення та перенесення даних. Контакт: hr@nexflow.work",
     submit: "Надіслати заявку",
     submitting: "Надсилання...",
     retry: "Спробувати знову",
@@ -380,7 +380,7 @@ const messages: Record<Locale, Messages> = {
       "Saya menyetujui pemrosesan data pribadi saya oleh Nexflow sp. z o.o. untuk tujuan rekrutmen, sesuai dengan GDPR.",
     privacyPolicyLabel: "Kebijakan Privasi",
     privacyPolicyText:
-      "Nexflow sp. z o.o. memproses data pribadi Anda untuk keperluan rekrutmen berdasarkan Pasal 6(1)(b) GDPR. Data akan disimpan selama 12 bulan setelah pengajuan lamaran, kecuali Anda dipekerjakan — dalam hal ini data disimpan selama masa kerja. Anda berhak mengakses, memperbaiki, menghapus, dan memindahkan data Anda. Kontak: kontakt@nexflow.eu",
+      "Nexflow sp. z o.o. memproses data pribadi Anda untuk keperluan rekrutmen berdasarkan Pasal 6(1)(b) GDPR. Data akan disimpan selama 12 bulan setelah pengajuan lamaran, kecuali Anda dipekerjakan — dalam hal ini data disimpan selama masa kerja. Anda berhak mengakses, memperbaiki, menghapus, dan memindahkan data Anda. Kontak: hr@nexflow.work",
     submit: "Kirim lamaran",
     submitting: "Mengirim...",
     retry: "Coba lagi",
@@ -452,7 +452,7 @@ const messages: Record<Locale, Messages> = {
       "Ik ga akkoord met de verwerking van mijn persoonsgegevens door Nexflow sp. z o.o. voor wervingsdoeleinden, in overeenstemming met de AVG.",
     privacyPolicyLabel: "Privacybeleid",
     privacyPolicyText:
-      "Nexflow sp. z o.o. verwerkt uw persoonsgegevens voor de uitvoering van het wervingsproces op grond van art. 6(1)(b) AVG. Gegevens worden 12 maanden na indiening van de sollicitatie bewaard, tenzij u wordt aangenomen — in dat geval worden de gegevens bewaard voor de duur van het dienstverband. U heeft het recht op inzage, rectificatie, verwijdering en overdraagbaarheid van uw gegevens. Contact: kontakt@nexflow.eu",
+      "Nexflow sp. z o.o. verwerkt uw persoonsgegevens voor de uitvoering van het wervingsproces op grond van art. 6(1)(b) AVG. Gegevens worden 12 maanden na indiening van de sollicitatie bewaard, tenzij u wordt aangenomen — in dat geval worden de gegevens bewaard voor de duur van het dienstverband. U heeft het recht op inzage, rectificatie, verwijdering en overdraagbaarheid van uw gegevens. Contact: hr@nexflow.work",
     submit: "Sollicitatie verzenden",
     submitting: "Verzenden...",
     retry: "Opnieuw proberen",
