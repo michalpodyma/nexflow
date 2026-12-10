@@ -464,5 +464,23 @@
     "b2_desc": "Wir helfen bei Genehmigungen, A1, ZUS — kein Papierkram Ihrerseits.",
     "b3_title": "Deutschland und Polen",
     "b3_desc": "Stellen auf beiden Seiten der Grenze. Arbeit mit oder ohne Unterkunft."
+  },
+  "JobsFallback": {
+    "confirmed_on": "Liste bestätigt: {date}.",
+    "openings_heading": "Wir rekrutieren aktuell",
+    "openings_desc": "Das sind die Stellen, für die wir derzeit rekrutieren. Bewerbungen nehmen wir wie gewohnt an — Formular und Telefon funktionieren.",
+    "role_warehouse": "Lagermitarbeiter",
+    "role_teamLeader": "Teamleiter (Vorarbeiter)",
+    "role_driver": "Fahrer",
+    "days_monSun": "Montag–Sonntag",
+    "days_monFri": "Montag–Freitag",
+    "shift_unspecified": "Schichtarbeit — Dienstplan im Gespräch",
+    "contract": "Zeitarbeitsvertrag oder Werk-/Dienstvertrag",
+    "rate_note": "Den Stundensatz nennen wir im Gespräch.",
+    "apply_cta": "Online bewerben",
+    "call_cta": "Rufen Sie an: {phone}",
+    "email_prefix": "Oder schreiben Sie uns:",
+    "other_roles_heading": "Nicht die passende Stelle?",
+    "other_roles_desc": "Bewerben Sie sich trotzdem. Wir rekrutieren laufend für Lager und Logistik in Polen und Deutschland, und jede Woche kommen neue Anfragen. Wir antworten innerhalb von 48 Stunden."
   }
 }

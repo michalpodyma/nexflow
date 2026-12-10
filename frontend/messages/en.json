@@ -409,5 +409,23 @@
     "b2_desc": "We assist with permits, A1, ZUS — no paperwork on your side.",
     "b3_title": "Germany and Poland",
     "b3_desc": "Openings on both sides of the border. Work with or without accommodation."
+  },
+  "JobsFallback": {
+    "confirmed_on": "List confirmed: {date}.",
+    "openings_heading": "Currently recruiting",
+    "openings_desc": "These are the roles we are recruiting for right now. Applications are being accepted as normal — the form and the phone line both work.",
+    "role_warehouse": "Warehouse associate",
+    "role_teamLeader": "Team leader",
+    "role_driver": "Driver",
+    "days_monSun": "Monday–Sunday",
+    "days_monFri": "Monday–Friday",
+    "shift_unspecified": "Shift work — schedule discussed at interview",
+    "contract": "Temporary employment contract or civil-law contract",
+    "rate_note": "Pay rate is given at interview.",
+    "apply_cta": "Apply online",
+    "call_cta": "Call us: {phone}",
+    "email_prefix": "Or email us:",
+    "other_roles_heading": "Not the role you are looking for?",
+    "other_roles_desc": "Apply anyway. We recruit continuously for warehousing and logistics in Poland and Germany, and new requirements come in every week. We reply within 48 hours."
   }
 }

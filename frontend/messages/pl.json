@@ -587,5 +587,23 @@
     "b2_desc": "Pomagamy z zezwoleniami, A1, ZUS — bez formalności z Twojej strony.",
     "b3_title": "Niemcy i Polska",
     "b3_desc": "Oferty po obu stronach granicy. Praca z zakwaterowaniem lub bez."
+  },
+  "JobsFallback": {
+    "confirmed_on": "Lista potwierdzona: {date}.",
+    "openings_heading": "Aktualnie rekrutujemy",
+    "openings_desc": "Poniżej rekrutacje, które prowadzimy w tej chwili. Zgłoszenia przyjmujemy normalnie — formularz i telefon działają bez przeszkód.",
+    "role_warehouse": "Pracownik magazynowy / magazynier",
+    "role_teamLeader": "Lider zespołu (brygadzista)",
+    "role_driver": "Kierowca",
+    "days_monSun": "poniedziałek–niedziela",
+    "days_monFri": "poniedziałek–piątek",
+    "shift_unspecified": "Praca zmianowa — grafik omawiamy na rozmowie",
+    "contract": "Umowa o pracę tymczasową lub umowa zlecenie",
+    "rate_note": "Stawkę podajemy podczas rozmowy.",
+    "apply_cta": "Aplikuj online",
+    "call_cta": "Zadzwoń: {phone}",
+    "email_prefix": "Możesz też napisać:",
+    "other_roles_heading": "Nie ma tu stanowiska dla Ciebie?",
+    "other_roles_desc": "Zostaw zgłoszenie mimo to. Rekrutujemy na bieżąco do magazynów i logistyki w Polsce i w Niemczech, a nowe zapotrzebowanie pojawia się co tydzień. Odpowiadamy w ciągu 48 godzin."
   }
 }

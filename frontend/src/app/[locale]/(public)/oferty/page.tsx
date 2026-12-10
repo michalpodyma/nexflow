@@ -4,6 +4,8 @@ import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
 import { HRappkaWidget } from "@/components/jobs/HRappkaWidget";
+import { OpeningsFallback } from "@/components/jobs/OpeningsFallback";
+import { getWidgetHealth } from "@/lib/hrappkaWidget";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -92,6 +94,14 @@ export default async function JobsPage({ params }: Props) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "JobsPage" });
 
+  // EUR-4132: HRappka answers 200 with its own "Invalid configuration /
+  // Invalid key provided" HTML when it rejects our integration key, and the
+  // widget injects that straight into the page. Probe before rendering, and
+  // fall back to openings we hold locally — the fallback always carries a
+  // working apply path, so it is the safe default when the probe is unsure.
+  const widgetHealth = await getWidgetHealth();
+  const fallback = <OpeningsFallback locale={locale} />;
+
   return (
     <>
       <Script
@@ -125,7 +135,11 @@ export default async function JobsPage({ params }: Props) {
       </section>
       <section className="py-12 bg-gray-50 min-h-[500px]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <HRappkaWidget locale={locale} />
+          {widgetHealth.healthy ? (
+            <HRappkaWidget locale={locale} fallback={fallback} />
+          ) : (
+            fallback
+          )}
         </div>
       </section>
     </>

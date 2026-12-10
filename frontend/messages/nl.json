@@ -587,5 +587,23 @@
     "b2_desc": "Wij helpen met vergunningen, A1, ZUS — geen papierwerk van uw kant.",
     "b3_title": "Duitsland en Polen",
     "b3_desc": "Vacatures aan beide kanten van de grens. Werk met of zonder accommodatie."
+  },
+  "JobsFallback": {
+    "confirmed_on": "Lijst bevestigd: {date}.",
+    "openings_heading": "Wij recruteren nu",
+    "openings_desc": "Dit zijn de functies waarvoor we op dit moment recruteren. Sollicitaties nemen we gewoon aan — het formulier en de telefoon werken.",
+    "role_warehouse": "Magazijnmedewerker",
+    "role_teamLeader": "Teamleider (voorman)",
+    "role_driver": "Chauffeur",
+    "days_monSun": "maandag–zondag",
+    "days_monFri": "maandag–vrijdag",
+    "shift_unspecified": "Ploegendienst — rooster bespreken we in het gesprek",
+    "contract": "Uitzendovereenkomst of opdrachtovereenkomst",
+    "rate_note": "Het uurtarief noemen we in het gesprek.",
+    "apply_cta": "Online solliciteren",
+    "call_cta": "Bel ons: {phone}",
+    "email_prefix": "Of mail ons:",
+    "other_roles_heading": "Niet de functie die u zoekt?",
+    "other_roles_desc": "Solliciteer toch. Wij recruteren continu voor warehousing en logistiek in Polen en Duitsland, en elke week komen er nieuwe aanvragen bij. Wij reageren binnen 48 uur."
   }
 }
